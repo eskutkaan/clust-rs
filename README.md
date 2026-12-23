@@ -124,5 +124,3 @@ Run the local checks before opening a pull request:
 cargo check
 cargo test
 ```
-
-The project is Rust-only. The library crate exposes the processing modules for Rust callers, and the `clust-rs` binary provides the command-line interface.
